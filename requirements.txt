@@ -1,9 +1,7 @@
-Flask
-protobuf
-protobuf_decoder
+requests
 psutil
-pycryptodome
-PyJWT==2.7.0
 PyJWT
-Requests
 urllib3
+flask
+protobuf
+protobuf-decoder
